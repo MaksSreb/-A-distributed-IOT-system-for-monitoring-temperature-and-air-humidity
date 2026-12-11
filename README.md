@@ -1,4 +1,3 @@
-[readme_md (2).md](https://github.com/user-attachments/files/36207763/readme_md.2.md)
 # Distributed IoT Temperature & Humidity Monitoring System
 
 ![Platform](https://img.shields.io/badge/Platform-Arduino%20%7C%20ESP32-00979D?logo=arduino&logoColor=white)
